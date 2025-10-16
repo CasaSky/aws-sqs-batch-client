@@ -5,14 +5,14 @@
          http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>io.github.CasaSky</groupId>
+    <groupId>io.github.casasky</groupId>
     <artifactId>aws-sqs-batch-client</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
     <name>AWS SQS Batch Client</name>
     <description>High-performance batch streaming library for AWS SQS with async I/O</description>
-    <url>https://github.com/CasaSky/aws-sqs-batch-client</url>
+    <url>https://github.com/casasky/aws-sqs-batch-client</url>
 
     <licenses>
         <license>
@@ -24,16 +24,16 @@
 
     <developers>
         <developer>
-            <id>CasaSky</id>
+            <id>casasky</id>
             <name>Talal</name>
             <email>mail@talaltabia.com</email>
         </developer>
     </developers>
 
     <scm>
-        <connection>scm:git:git://github.com/CasaSky/aws-sqs-batch-client.git</connection>
-        <developerConnection>scm:git:ssh://github.com:CasaSky/aws-sqs-batch-client.git</developerConnection>
-        <url>https://github.com/CasaSky/aws-sqs-batch-client/tree/main</url>
+        <connection>scm:git:git://github.com/casasky/aws-sqs-batch-client.git</connection>
+        <developerConnection>scm:git:ssh://github.com:casasky/aws-sqs-batch-client.git</developerConnection>
+        <url>https://github.com/casasky/aws-sqs-batch-client/tree/main</url>
     </scm>
 
     <properties>

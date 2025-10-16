@@ -1,4 +1,4 @@
-package io.github.sqsbatch;
+package io.github.casasky.sqsbatch;
 
 /**
  * Represents a message for FIFO queues with required attributes.

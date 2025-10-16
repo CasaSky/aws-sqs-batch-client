@@ -21,7 +21,7 @@ High-performance batch streaming library for AWS SQS with async I/O and intellig
 
 ```xml
 <dependency>
-    <groupId>io.github.placeholder</groupId>
+    <groupId>io.github.CasaSky</groupId>
     <artifactId>aws-sqs-batch-client</artifactId>
     <version>1.0.0</version>
 </dependency>
@@ -30,7 +30,7 @@ High-performance batch streaming library for AWS SQS with async I/O and intellig
 ### Gradle
 
 ```gradle
-implementation 'io.github.placeholder:aws-sqs-batch-client:1.0.0'
+implementation 'io.github.CasaSky:aws-sqs-batch-client:1.0.0'
 ```
 
 ## Quick Start
@@ -219,7 +219,7 @@ try {
 ## Building from Source
 
 ```bash
-git clone https://github.com/placeholder/aws-sqs-batch-client.git
+git clone https://github.com/CasaSky/aws-sqs-batch-client.git
 cd aws-sqs-batch-client
 mvn clean install
 ```
@@ -241,12 +241,12 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## Support
 
 For issues and questions:
-- Open an issue on [GitHub](https://github.com/placeholder/aws-sqs-batch-client/issues)
+- Open an issue on [GitHub](https://github.com/CasaSky/aws-sqs-batch-client/issues)
 - Check existing issues for similar problems
 
 ## Author
 
-**[Your Name]** - [your.email@example.com]
+**Talal** - [mail@talaltabia.com]
 
 ## Acknowledgments
 

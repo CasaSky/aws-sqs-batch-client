@@ -1,4 +1,4 @@
-package io.github.sqsbatch;
+package io.github.casasky.sqsbatch;
 
 public class BatchProcessingException extends RuntimeException {
     

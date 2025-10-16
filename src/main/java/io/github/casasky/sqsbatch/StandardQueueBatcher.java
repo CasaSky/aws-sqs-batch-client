@@ -1,4 +1,4 @@
-package io.github.sqsbatch;
+package io.github.casasky.sqsbatch;
 
 import software.amazon.awssdk.services.sqs.SqsAsyncClient;
 import software.amazon.awssdk.services.sqs.model.SendMessageBatchRequestEntry;

@@ -1,4 +1,4 @@
-package io.github.sqsbatch;
+package io.github.casasky.sqsbatch;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -49,7 +49,7 @@ abstract class AbstractQueueBatcher<T> {
         AtomicLong processedCount = new AtomicLong(0);
         
         List<T> buffer = new ArrayList<>(batchSize);
-        List<CompletableFuture<Void>> futures = new ArrayList<>();
+        List<CompletableFuture<Object>> futures = new ArrayList<>();
         
         try {
             getMessageStream().forEach(message -> {
@@ -78,7 +78,7 @@ abstract class AbstractQueueBatcher<T> {
             long duration = System.currentTimeMillis() - startTime;
             double throughput = duration > 0 ? (processedCount.get() * 1000.0) / duration : 0;
             
-            log.info("Batch streaming completed. Processed: {}, Duration: {}ms, Throughput: {:.2f} msg/sec",
+            log.info("Batch streaming completed. Processed: {}, Duration: {}ms, Throughput: {} msg/sec",
                     processedCount.get(), duration, throughput);
             
         } catch (Exception e) {
@@ -86,7 +86,7 @@ abstract class AbstractQueueBatcher<T> {
         }
     }
     
-    private CompletableFuture<Void> sendBatch(List<T> batch) {
+    private CompletableFuture<Object> sendBatch(List<T> batch) {
         List<SendMessageBatchRequestEntry> entries = new ArrayList<>(batch.size());
         
         for (int i = 0; i < batch.size(); i++) {
@@ -118,7 +118,7 @@ abstract class AbstractQueueBatcher<T> {
                 });
     }
     
-    private void waitForFutures(List<CompletableFuture<Void>> futures) {
+    private void waitForFutures(List<CompletableFuture<Object>> futures) {
         try {
             CompletableFuture.allOf(futures.toArray(new CompletableFuture[0])).join();
         } catch (Exception e) {
